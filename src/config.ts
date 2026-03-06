@@ -1,8 +1,8 @@
 export const config = {
     branding: {
-        name: "Despacho Jurídico Vázquez y Vázquez",
+        name: "Despacho Jurídico Vázquez",
         slogan: "Justicia y Resultados",
-        logo: "VÁZQUEZ & VÁZQUEZ",
+        logo: "VÁZQUEZ",
     },
 
     landingClientId: "b1f1964c-d33c-44ca-9190-e7e24c5d9971",
